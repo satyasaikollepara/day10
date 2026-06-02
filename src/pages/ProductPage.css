@@ -1,0 +1,17 @@
+.page {
+  padding: 20px;
+}
+
+.productSection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .productSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}

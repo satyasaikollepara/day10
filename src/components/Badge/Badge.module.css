@@ -1,0 +1,21 @@
+.badge {
+  color: white;
+  border-radius: 12px;
+  margin: 5px;
+}
+
+.green {
+  background: green;
+}
+
+.red {
+  background: red;
+}
+
+.blue {
+  background: blue;
+}
+
+.medium {
+  padding: 6px 12px;
+}
